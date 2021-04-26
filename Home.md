@@ -12,7 +12,7 @@ npm install ksdp
 
 
 ### **Integration:** 
-* [IoC: Inversion of Control](doc/integration.ioc.md) 
+* [IoC: Inversion of Control](https://github.com/ameksike/ksdp/wiki/IoC-from-Integration-Group) 
 * [DI:](doc/integration.ioc.md) Dependency Injection is a technique in which an object receives other objects that it depends on.
 * [LS:](doc/integration.ioc.md) Service Locator pattern is a design pattern used in software development to encapsulate the processes involved in obtaining a service with a strong abstraction layer.
 
