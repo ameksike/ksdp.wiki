@@ -1,4 +1,4 @@
-## common projects
+## Common Projects
 
 + [Ksike Framework: Rhino - focus on JavaScript and Node.js](https://github.com/ameksike/ksike.rhino.framework) 
 + [Koop: Ksike Object Oriented Prograning (KOOP)](https://github.com/ameksike/ksike.rhino.oop) 
