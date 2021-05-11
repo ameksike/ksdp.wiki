@@ -12,7 +12,7 @@ npm install ksdp
 
 
 ### **Integration:** 
-* [IoC](doc/integration.ioc.md) Inversion of Control inverts the flow of control as compared to traditional control flow.
+* [IoC](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Inversion of Control inverts the flow of control as compared to traditional control flow.
 * [DI](doc/integration.ioc.md) Dependency Injection is a technique in which an object receives other objects that it depends on.
 * [LS](doc/integration.ioc.md) Service Locator pattern is a design pattern used in software development to encapsulate the processes involved in obtaining a service with a strong abstraction layer.
 
