@@ -11,12 +11,12 @@ npm install ksdp
 ### This library is divided into four main categories, which are described below 
 
 
-### **Integration:** 
+### **Integration** 
 * [IoC](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Inversion of Control inverts the flow of control as compared to traditional control flow.
 * [DI](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Dependency Injection is a technique in which an object receives other objects that it depends on.
 * [LS](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Service Locator pattern is a design pattern used in software development to encapsulate the processes involved in obtaining a service with a strong abstraction layer.
 
-### **Creational:** 
+### **Creational** 
 Creational patterns are ones that create objects, rather than having to instantiate objects directly. This gives the program more flexibility in deciding which objects need to be created for a given case.
 
 * Abstract factory groups object factories that have a common theme.
@@ -25,7 +25,7 @@ Creational patterns are ones that create objects, rather than having to instanti
 * Prototype creates objects by cloning an existing object.
 * Singleton restricts object creation for a class to only one instance.
 
-### **Structural:** 
+### **Structural** 
 These concern class and object composition. They use inheritance to compose interfaces and define ways to compose objects to obtain new functionality.
 
 * Adapter allows classes with incompatible interfaces to work together by wrapping its own interface around that of an already existing class.
@@ -36,7 +36,8 @@ These concern class and object composition. They use inheritance to compose inte
 * Flyweight reduces the cost of creating and manipulating a large number of similar objects.
 * Proxy provides a placeholder for another object to control access, reduce cost, and reduce complexity.
 
-### **Behavioral:** Most of these design patterns are specifically concerned with communication between objects.
+### **Behavioral** 
+Most of these design patterns are specifically concerned with communication between objects.
 
 * Chain of responsibility delegates commands to a chain of processing objects.
 * Command creates objects that encapsulate actions and parameters.
