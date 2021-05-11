@@ -20,7 +20,7 @@ npm install ksdp
 
 * Abstract factory groups object factories that have a common theme.
 * Builder constructs complex objects by separating construction and representation.
-* [Factory](doc/creational.factory.md)  method creates objects without specifying the exact class to create.
+* [Factory](https://github.com/ameksike/ksdp/wiki/Creational-Factory)  method creates objects without specifying the exact class to create.
 * Prototype creates objects by cloning an existing object.
 * Singleton restricts object creation for a class to only one instance.
 
