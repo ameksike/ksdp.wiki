@@ -16,7 +16,8 @@ npm install ksdp
 * [DI](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Dependency Injection is a technique in which an object receives other objects that it depends on.
 * [LS](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Service Locator pattern is a design pattern used in software development to encapsulate the processes involved in obtaining a service with a strong abstraction layer.
 
-### **Creational:** Creational patterns are ones that create objects, rather than having to instantiate objects directly. This gives the program more flexibility in deciding which objects need to be created for a given case.
+### **Creational:** 
+Creational patterns are ones that create objects, rather than having to instantiate objects directly. This gives the program more flexibility in deciding which objects need to be created for a given case.
 
 * Abstract factory groups object factories that have a common theme.
 * Builder constructs complex objects by separating construction and representation.
@@ -24,7 +25,8 @@ npm install ksdp
 * Prototype creates objects by cloning an existing object.
 * Singleton restricts object creation for a class to only one instance.
 
-### **Structural:** These concern class and object composition. They use inheritance to compose interfaces and define ways to compose objects to obtain new functionality.
+### **Structural:** 
+These concern class and object composition. They use inheritance to compose interfaces and define ways to compose objects to obtain new functionality.
 
 * Adapter allows classes with incompatible interfaces to work together by wrapping its own interface around that of an already existing class.
 * Bridge decouples an abstraction from its implementation so that the two can vary independently.
