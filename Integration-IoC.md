@@ -84,8 +84,8 @@ class DefaultController extends Controller {
     }
 }
 // .............................. FILE project/main.js ..................
-const controller = this.helper.get({
-    "DefaultController",
+const controller = helper.get({
+    name: "DefaultController",
     type: 'instance',
     path: 'controllers',
     options: {
