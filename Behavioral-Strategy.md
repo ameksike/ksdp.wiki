@@ -43,6 +43,20 @@ Note that, the parameter of the 'Strategy::get' function is composed of 3 essent
 * Type {String}, payload.name it is target name
 * Type {Any}, payload.params it is parameters for target constructor
 
+
+### It is possible to define default values
+```Js
+strategy.configure({ 
+    path: __dirname, 
+    type: 'encode',
+    default: 'Crypto', 
+    params: { encode: 'md5' } 
+});
+
+const obj = strategy.get();
+const out = obj.encode('this is a test');
+```
+
 Another common solution:
 ```js
 // .............................. FILE project/Algorism.js .....
@@ -64,17 +78,4 @@ module.exports = Algorism;
 const Algorism = require('./Algorism');
 const myalg = new Algorism()
 console.log(myalg.encode("KIII", "Base64"));
-```
-
-### It is possible to define default values
-```Js
-strategy.configure({ 
-    path: __dirname, 
-    type: 'encode',
-    default: 'Crypto', 
-    params: { encode: 'md5' } 
-});
-
-const obj = strategy.get();
-const out = obj.encode('this is a test');
 ```
