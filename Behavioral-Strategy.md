@@ -32,16 +32,39 @@ const KsDp = require('ksdp');
 const strategy = new KsDp.behavioral.Strategy({ path: __dirname, default: 'encode' });
 
 const obj = strategy.get({ name: 'Md5', type: 'encode' });
-const out = obj.get('this is a test');
+console.log(obj?.encode('this is a test'));
 
 const objBase64 = strategy.get("Base64");
-console.log(objBase64?.encode('this is a test'))
+console.log(objBase64?.encode('this is a test'));
 ```
 
 Note that, the parameter of the 'Strategy::get' function is composed of 3 essential attributes:
 * Type {String}, payload.type it is target path name or ID for a group of targets
 * Type {String}, payload.name it is target name
 * Type {Any}, payload.params it is parameters for target constructor
+
+Another common solution:
+```js
+// .............................. FILE project/Algorism.js .....
+const KsDp = require('ksdp');
+
+class Algorism {
+    constructor(){
+        this.strategy = new KsDp.behavioral.Strategy({ path: __dirname, default: 'encode' });
+    }
+
+    encode(data, type='Md5'){
+        const alg = this.strategy.get(type);
+        return alg?.encode(data);
+    }
+}
+module.exports = Algorism;
+
+// .............................. FILE project/main.js .....
+const Algorism = require('./Algorism');
+const myalg = new Algorism()
+console.log(myalg.encode("KIII", "Base64"));
+```
 
 ### It is possible to define default values
 ```Js
