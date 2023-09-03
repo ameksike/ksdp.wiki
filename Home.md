@@ -15,8 +15,7 @@ npm install ksdp
 * [IoC](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Inversion of Control inverts the flow of control as compared to traditional control flow.
 * [DI](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Dependency Injection is a technique in which an object receives other objects that it depends on.
 * [LS](https://github.com/ameksike/ksdp/wiki/Integration-IoC) Service Locator pattern is a design pattern used in software development to encapsulate the processes involved in obtaining a service with a strong abstraction layer.
-* Hook: In the Hooks and Anchors design pattern, the hook is implemented with a hook object society, which is designed at the outset to fully encapsulate work of the hook method. The hook method, therefore, reduces to a hook operation that delegates program flow to the society of hook objects.
-[Hook](https://github.com/ameksike/ksdp/blob/main/doc/integration.hook.md) The Hooks pattern is a design pattern that facilitates event-driven programming within a software architecture.
+* [Hook](https://github.com/ameksike/ksdp/blob/main/doc/integration.hook.md): In the Hooks and Anchors design pattern, the hook is implemented with a hook object society, which is designed at the outset to fully encapsulate the work of the hook method. The hook method, therefore, reduces to a hook operation that delegates program flow to the society of hook objects. The Hooks pattern is a design pattern that facilitates event-driven programming within a software architecture.
 
 ### **Creational** 
 Creational patterns are ones that create objects, rather than having to instantiate objects directly. This gives the program more flexibility in deciding which objects need to be created for a given case.
